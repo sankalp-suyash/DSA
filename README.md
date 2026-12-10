@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/sankalp-suyash/DSA/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/sankalp-suyash/DSA/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/sankalp-suyash/DSA/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/sankalp-suyash/DSA/tree/master/0860-lemonade-change) |
 | [1448-maximum-69-number](https://github.com/sankalp-suyash/DSA/tree/master/1448-maximum-69-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sankalp-suyash/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/sankalp-suyash/DSA/tree/master/1903-largest-odd-number-in-string) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/sankalp-suyash/DSA/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/sankalp-suyash/DSA/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/sankalp-suyash/DSA/tree/master/0485-max-consecutive-ones) |
+| [0860-lemonade-change](https://github.com/sankalp-suyash/DSA/tree/master/0860-lemonade-change) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/sankalp-suyash/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sankalp-suyash/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/sankalp-suyash/DSA/tree/master/1480-running-sum-of-1d-array) |
